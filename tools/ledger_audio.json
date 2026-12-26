@@ -1,0 +1,1815 @@
+{
+ "note": "所有素材為 CC0 或美國政府公有領域作品；下載與授權檢查見 tools/fetch_sfx.py，烘焙見 tools/gen_sfx.py",
+ "sources": {
+  "firearm/AK-47_C_28P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FAK-47%2FC_28P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "AK-47 C_28P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/AR-15_D_24P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FAR-15%2FD_24P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "AR-15 D_24P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/AR-15_D_32P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FAR-15%2FD_32P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "AR-15 D_32P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Arisaka_E_18P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FArisaka%2FE_18P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Arisaka E_18P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Carl_Gustav_M45_G_33P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FCarl%20Gustav%20M45%2FG_33P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Carl Gustav M45 G_33P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Marlin_336_I_17P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FMarlin%20336%2FI_17P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Marlin 336 I_17P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Marlin_336_I_22P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FMarlin%20336%2FI_22P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Marlin 336 I_22P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Model_12_K_17P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FModel%2012%2FK_17P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Model 12 K_17P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Model_12_K_22P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FModel%2012%2FK_22P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Model 12 K_22P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Mosin_Nagant_M_21P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FMosin%20Nagant%2FM_21P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Mosin Nagant M_21P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Mosin_Nagant_M_26P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FMosin%20Nagant%2FM_26P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Mosin Nagant M_26P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Mossberg_N_26P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FMossberg%2FN_26P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Mossberg N_26P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Mossberg_N_30P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FMossberg%2FN_30P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Mossberg N_30P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Nova_O_17P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FNova%2FO_17P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Nova O_17P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Nova_O_21P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FNova%2FO_21P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Nova O_21P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/PPSh_P_30P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FPPSh%2FP_30P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "PPSh P_30P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/SKS_U_14P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FSKS%2FU_14P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "SKS U_14P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/SKS_U_19P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FSKS%2FU_19P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "SKS U_19P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Savage_10_.300_Blackout_T_17P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FSavage%2010%20.300%20Blackout%2FT_17P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Savage 10 .300 Blackout T_17P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Savage_10_.300_Blackout_T_27P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FSavage%2010%20.300%20Blackout%2FT_27P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Savage 10 .300 Blackout T_27P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "firearm/Tikka_W_24P.wav": {
+   "url": "https://archive.org/download/the-free-firearm-sound-effects-library-by-still-north-media/Prepared%20SFX%20Library.zip/Prepared%20SFX%20Library%2FTikka%2FW_24P.wav",
+   "page": "https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media",
+   "title": "Tikka W_24P",
+   "license": "CC0 1.0",
+   "author": "Still North Media（Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney）"
+  },
+  "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4%29.wav",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4).wav",
+   "title": "Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4).wav",
+   "license": "Public Domain（美國政府作品）",
+   "author": "NASA Kennedy Space Center"
+  },
+  "usc/GOLD_TAPE_32_Electricity/G32-01-Giant_Electrical_Discharge.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_32_Electricity/G32-01-Giant%20Electrical%20Discharge.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_32_Electricity",
+   "title": "G32-01-Giant Electrical Discharge.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-02_37mm_Anti-Tank_Gun.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-02_37mm%20Anti-Tank%20Gun.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-02_37mm Anti-Tank Gun.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades%20Exploding.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-03-Grenades Exploding.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-05-Large_Gun_Firing.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-05-Large%20Gun%20Firing.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-05-Large Gun Firing.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-15-Five%20Loud%20Bursts.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-15-Five Loud Bursts.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-16-Explosion_with_Metallic_Debris.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-16-Explosion%20with%20Metallic%20Debris.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-16-Explosion with Metallic Debris.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-25-Bazooka.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-25-Bazooka.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-25-Bazooka.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_33_Explosions_and_War/G33-29-Mortar_Gun.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_33_Explosions_and_War/G33-29-Mortar%20Gun.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_33_Explosions_and_War",
+   "title": "G33-29-Mortar Gun.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_35_Gun_Shots/G35-03-Shotgun_Blasts.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_35_Gun_Shots/G35-03-Shotgun%20Blasts.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_35_Gun_Shots",
+   "title": "G35-03-Shotgun Blasts.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/GOLD_TAPE_35_Gun_Shots/G35-14-Booming_Rifle_Blasts.flac": {
+   "url": "https://archive.org/download/GOLD_TAPE_35_Gun_Shots/G35-14-Booming%20Rifle%20Blasts.flac",
+   "page": "https://archive.org/details/GOLD_TAPE_35_Gun_Shots",
+   "title": "G35-14-Booming Rifle Blasts.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Air_Industry/R17-01-Pressurized_Air.flac": {
+   "url": "https://archive.org/download/Red_Library_Air_Industry/R17-01-Pressurized%20Air.flac",
+   "page": "https://archive.org/details/Red_Library_Air_Industry",
+   "title": "R17-01-Pressurized Air.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Air_Industry/R28-07-Big_Blasts_of_Air.flac": {
+   "url": "https://archive.org/download/Red_Library_Air_Industry/R28-07-Big%20Blasts%20of%20Air.flac",
+   "page": "https://archive.org/details/Red_Library_Air_Industry",
+   "title": "R28-07-Big Blasts of Air.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Air_Industry/R30-13-Lighting_Gas_Torch_and_Rising_Hiss.flac": {
+   "url": "https://archive.org/download/Red_Library_Air_Industry/R30-13-Lighting%20Gas%20Torch%20and%20Rising%20Hiss.flac",
+   "page": "https://archive.org/details/Red_Library_Air_Industry",
+   "title": "R30-13-Lighting Gas Torch and Rising Hiss.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Aircraft_Jets/R02-42-Jet_Start_Up.flac": {
+   "url": "https://archive.org/download/Red_Library_Aircraft_Jets/R02-42-Jet%20Start%20Up.flac",
+   "page": "https://archive.org/details/Red_Library_Aircraft_Jets",
+   "title": "R02-42-Jet Start Up.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Explosions/R09-52-Huge_Explosion_with_Long_Decay.flac": {
+   "url": "https://archive.org/download/Red_Library_Explosions/R09-52-Huge%20Explosion%20with%20Long%20Decay.flac",
+   "page": "https://archive.org/details/Red_Library_Explosions",
+   "title": "R09-52-Huge Explosion with Long Decay.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Explosions/R09-53-Huge_Explosion.flac": {
+   "url": "https://archive.org/download/Red_Library_Explosions/R09-53-Huge%20Explosion.flac",
+   "page": "https://archive.org/details/Red_Library_Explosions",
+   "title": "R09-53-Huge Explosion.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Explosions/R29-33-Large_Explosion_with_Metal_and_Glass_Debris.flac": {
+   "url": "https://archive.org/download/Red_Library_Explosions/R29-33-Large%20Explosion%20with%20Metal%20and%20Glass%20Debris.flac",
+   "page": "https://archive.org/details/Red_Library_Explosions",
+   "title": "R29-33-Large Explosion with Metal and Glass Debris.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Explosions/R30-06-Big_Crisp_Explosions.flac": {
+   "url": "https://archive.org/download/Red_Library_Explosions/R30-06-Big%20Crisp%20Explosions.flac",
+   "page": "https://archive.org/details/Red_Library_Explosions",
+   "title": "R30-06-Big Crisp Explosions.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Explosions/R30-07-Big_Explosions_Some_Debris.flac": {
+   "url": "https://archive.org/download/Red_Library_Explosions/R30-07-Big%20Explosions%20Some%20Debris.flac",
+   "page": "https://archive.org/details/Red_Library_Explosions",
+   "title": "R30-07-Big Explosions Some Debris.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Fire/R09-60-Furnace_Flame.flac": {
+   "url": "https://archive.org/download/Red_Library_Fire/R09-60-Furnace%20Flame.flac",
+   "page": "https://archive.org/details/Red_Library_Fire",
+   "title": "R09-60-Furnace Flame.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Fire/R27-33-Torch_Pulled_Back_and_Forth.flac": {
+   "url": "https://archive.org/download/Red_Library_Fire/R27-33-Torch%20Pulled%20Back%20and%20Forth.flac",
+   "page": "https://archive.org/details/Red_Library_Fire",
+   "title": "R27-33-Torch Pulled Back and Forth.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Guns_Machine/R12-06-Machine_Gun_Single_Shots.flac": {
+   "url": "https://archive.org/download/Red_Library_Guns_Machine/R12-06-Machine%20Gun%20Single%20Shots.flac",
+   "page": "https://archive.org/details/Red_Library_Guns_Machine",
+   "title": "R12-06-Machine Gun Single Shots.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Guns_Misc/R11-57-Shotgun_Blast.flac": {
+   "url": "https://archive.org/download/Red_Library_Guns_Misc/R11-57-Shotgun%20Blast.flac",
+   "page": "https://archive.org/details/Red_Library_Guns_Misc",
+   "title": "R11-57-Shotgun Blast.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Guns_Misc/R12-24-Rifle_Cocking_Close.flac": {
+   "url": "https://archive.org/download/Red_Library_Guns_Misc/R12-24-Rifle%20Cocking%2C%20Close.flac",
+   "page": "https://archive.org/details/Red_Library_Guns_Misc",
+   "title": "R12-24-Rifle Cocking, Close.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Guns_Misc/R12-26-Guns_Cocking.flac": {
+   "url": "https://archive.org/download/Red_Library_Guns_Misc/R12-26-Guns%20Cocking.flac",
+   "page": "https://archive.org/details/Red_Library_Guns_Misc",
+   "title": "R12-26-Guns Cocking.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Machines_2/R21-36-Vari-Speed_Motor.flac": {
+   "url": "https://archive.org/download/Red_Library_Machines_2/R21-36-Vari-Speed%20Motor.flac",
+   "page": "https://archive.org/details/Red_Library_Machines_2",
+   "title": "R21-36-Vari-Speed Motor.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Machines_2/R29-15-Huge_Industrial_Machine_or_Tram.flac": {
+   "url": "https://archive.org/download/Red_Library_Machines_2/R29-15-Huge%20Industrial%20Machine%20or%20Tram.flac",
+   "page": "https://archive.org/details/Red_Library_Machines_2",
+   "title": "R29-15-Huge Industrial Machine or Tram.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Metal/R08-55-Metal_Clanks.flac": {
+   "url": "https://archive.org/download/Red_Library_Metal/R08-55-Metal%20Clanks.flac",
+   "page": "https://archive.org/details/Red_Library_Metal",
+   "title": "R08-55-Metal Clanks.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac": {
+   "url": "https://archive.org/download/Red_Library_Metal/R15-05-Clanging%20Metal.flac",
+   "page": "https://archive.org/details/Red_Library_Metal",
+   "title": "R15-05-Clanging Metal.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Metal/R15-07-Metal_Clangs_and_Hollow_Hits.flac": {
+   "url": "https://archive.org/download/Red_Library_Metal/R15-07-Metal%20Clangs%20and%20Hollow%20Hits.flac",
+   "page": "https://archive.org/details/Red_Library_Metal",
+   "title": "R15-07-Metal Clangs and Hollow Hits.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Metal/R16-34-Banging_Metal_Pipe.flac": {
+   "url": "https://archive.org/download/Red_Library_Metal/R16-34-Banging%20Metal%20Pipe.flac",
+   "page": "https://archive.org/details/Red_Library_Metal",
+   "title": "R16-34-Banging Metal Pipe.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Metal/R16-35-Metal_Thump.flac": {
+   "url": "https://archive.org/download/Red_Library_Metal/R16-35-Metal%20Thump.flac",
+   "page": "https://archive.org/details/Red_Library_Metal",
+   "title": "R16-35-Metal Thump.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Metal/R27-39-Metal_Clanks_and_Hits.flac": {
+   "url": "https://archive.org/download/Red_Library_Metal/R27-39-Metal%20Clanks%20and%20Hits.flac",
+   "page": "https://archive.org/details/Red_Library_Metal",
+   "title": "R27-39-Metal Clanks and Hits.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac": {
+   "url": "https://archive.org/download/Red_Library_Nature_Wind/R22-11-Blustery%20Wind%20Loop.flac",
+   "page": "https://archive.org/details/Red_Library_Nature_Wind",
+   "title": "R22-11-Blustery Wind Loop.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Nature_Wind/R27-28-Big_Cold_Winter_Wind.flac": {
+   "url": "https://archive.org/download/Red_Library_Nature_Wind/R27-28-Big%20Cold%20Winter%20Wind.flac",
+   "page": "https://archive.org/details/Red_Library_Nature_Wind",
+   "title": "R27-28-Big Cold Winter Wind.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Sci-Fi/R29-58-Huge_Drum_or_Fantasy_Footsteps..flac": {
+   "url": "https://archive.org/download/Red_Library_Sci-Fi/R29-58-Huge%20Drum%20or%20Fantasy%20Footsteps..flac",
+   "page": "https://archive.org/details/Red_Library_Sci-Fi",
+   "title": "R29-58-Huge Drum or Fantasy Footsteps..flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac": {
+   "url": "https://archive.org/download/Red_Library_Tools/R18-01-Large%20Ratchet%20Turn%20and%20Spin.flac",
+   "page": "https://archive.org/details/Red_Library_Tools",
+   "title": "R18-01-Large Ratchet Turn and Spin.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIR/BURST/AIRBrst_Carbon%20dioxide%20fire%20extinguisher_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIR",
+   "title": "BURST/AIRBrst_Carbon dioxide fire extinguisher_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIR/BURST/AIRBrst_Carbon%20dioxide%20fire%20extinguisher%3B%20long%20blast_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIR",
+   "title": "BURST/AIRBrst_Carbon dioxide fire extinguisher; long blast_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIR/BURST/AIRBrst_Steam%20or%20fire%20extinguisher%20blasts_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIR",
+   "title": "BURST/AIRBrst_Steam or fire extinguisher blasts_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIR/AIRHiss_Air_nozzle_spraying_this_way_and_that.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIR/HISS/AIRHiss_Air%20nozzle%20spraying%20this%20way%20and%20that_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIR",
+   "title": "HISS/AIRHiss_Air nozzle spraying this way and that_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIRCRAFT/ROCKET/AERORckt_Atlas%20missile%20launch_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIRCRAFT",
+   "title": "ROCKET/AERORckt_Atlas missile launch_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIRCRAFT/AERORckt_Multiple_rocket_takeoffs_amazing_distortion_.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIRCRAFT/ROCKET/AERORckt_Multiple%20rocket%20takeoffs%3B%20amazing%20distortion%3B_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIRCRAFT",
+   "title": "ROCKET/AERORckt_Multiple rocket takeoffs; amazing distortion;_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_AIRCRAFT/AERORckt_Small_rocket_launch.flac": {
+   "url": "https://archive.org/download/SSE_Library_AIRCRAFT/ROCKET/AERORckt_Small%20rocket%20launch_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_AIRCRAFT",
+   "title": "ROCKET/AERORckt_Small rocket launch_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ALARMS/ALRMSirn_Single_air_raid_siren.flac": {
+   "url": "https://archive.org/download/SSE_Library_ALARMS/SIREN/ALRMSirn_Single%20air%20raid%20siren_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ALARMS",
+   "title": "SIREN/ALRMSirn_Single air raid siren_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac": {
+   "url": "https://archive.org/download/SSE_Library_BULLETS/IMPACT/BLLTImpt_50%20cal%20Browning%20machine%20gun%20bullet%20impacts_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_BULLETS",
+   "title": "IMPACT/BLLTImpt_50 cal Browning machine gun bullet impacts_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_BULLETS/BLLTImpt_Shooting_gallery_hitting_metal_targets.flac": {
+   "url": "https://archive.org/download/SSE_Library_BULLETS/IMPACT/BLLTImpt_Shooting%20gallery%3B%20hitting%20metal%20targets_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_BULLETS",
+   "title": "IMPACT/BLLTImpt_Shooting gallery; hitting metal targets_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_BULLETS/BLLTRico_Rifle_ricochets.flac": {
+   "url": "https://archive.org/download/SSE_Library_BULLETS/RICOCHET/BLLTRico_Rifle%20ricochets_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_BULLETS",
+   "title": "RICOCHET/BLLTRico_Rifle ricochets_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_BULLETS/BLLTShel_Ejecting_shells_from_357_magnum_pistol.flac": {
+   "url": "https://archive.org/download/SSE_Library_BULLETS/SHELL/BLLTShel_Ejecting%20shells%20from%20357%20magnum%20pistol_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_BULLETS",
+   "title": "SHELL/BLLTShel_Ejecting shells from 357 magnum pistol_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_BULLETS/BLLTShel_Loading_cartridges_into_a_rifle.flac": {
+   "url": "https://archive.org/download/SSE_Library_BULLETS/SHELL/BLLTShel_Loading%20cartridges%20into%20a%20rifle_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_BULLETS",
+   "title": "SHELL/BLLTShel_Loading cartridges into a rifle_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_CHAINS/CHAINMvmt_Rattling_chains_or_spurs_high_metal_clinks.flac": {
+   "url": "https://archive.org/download/SSE_Library_CHAINS/MOVEMENT/CHAINMvmt_Rattling%20chains%20or%20spurs%3B%20high%20metal%20clinks_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_CHAINS",
+   "title": "MOVEMENT/CHAINMvmt_Rattling chains or spurs; high metal clinks_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_DOORS/DOORElec_Electric_garage_door_motor_open_close.flac": {
+   "url": "https://archive.org/download/SSE_Library_DOORS/ELECTRIC/DOORElec_Electric%20garage%20door%20motor%20open%20%26%20close_CHS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_DOORS",
+   "title": "ELECTRIC/DOORElec_Electric garage door motor open & close_CHS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac": {
+   "url": "https://archive.org/download/SSE_Library_DOORS/PRISON/DOORPrisn_Jail%20door%20squeak%3B%20could%20be%20other%20large%20door_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_DOORS",
+   "title": "PRISON/DOORPrisn_Jail door squeak; could be other large door_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac": {
+   "url": "https://archive.org/download/SSE_Library_DOORS/SLIDING/DOORSlid_Sliding%20boxcar%20door%3B%20could%20be%20any%20sliding_CHS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_DOORS",
+   "title": "SLIDING/DOORSlid_Sliding boxcar door; could be any sliding_CHS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcing_and_sparking.flac": {
+   "url": "https://archive.org/download/SSE_Library_ELECTRICITY/ARC/ELECArc_Electrical%20arcing%20and%20sparking_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ELECTRICITY",
+   "title": "ARC/ELECArc_Electrical arcing and sparking_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac": {
+   "url": "https://archive.org/download/SSE_Library_ELECTRICITY/ARC/ELECArc_Electrical%20arcs%3B%20arcing%20metal%20vibration%20squeals_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ELECTRICITY",
+   "title": "ARC/ELECArc_Electrical arcs; arcing metal vibration squeals_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac": {
+   "url": "https://archive.org/download/SSE_Library_ELECTRICITY/SPARKS/ELECSprk_Huge%20hissing%20electric%20sparks%20nearby_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ELECTRICITY",
+   "title": "SPARKS/ELECSprk_Huge hissing electric sparks nearby_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac": {
+   "url": "https://archive.org/download/SSE_Library_ELECTRICITY/SPARKS/ELECSprk_Loud%20electrical%20effect%3B%20sparks%20and%20hum_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ELECTRICITY",
+   "title": "SPARKS/ELECSprk_Loud electrical effect; sparks and hum_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ELECTRICITY/ELECSprk_Tesla_coil_sparking_and_humming.flac": {
+   "url": "https://archive.org/download/SSE_Library_ELECTRICITY/SPARKS/ELECSprk_Tesla%20coil%20sparking%20and%20humming_CHS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ELECTRICITY",
+   "title": "SPARKS/ELECSprk_Tesla coil sparking and humming_CHS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac": {
+   "url": "https://archive.org/download/SSE_Library_ELECTRICITY/ZAP/ELECZap_Machine%20made%20electrical%20lightning%20explosions_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ELECTRICITY",
+   "title": "ZAP/ELECZap_Machine made electrical lightning explosions_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Explosion_bomb_or_shell.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Explosion%3B%20bomb%20or%20shell_CHS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Explosion; bomb or shell_CHS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Explosion_with_falling_debris.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Explosion%20with%20falling%20debris_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Explosion with falling debris_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Grenade_explodes.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Grenade%20explodes_CHS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Grenade explodes_CHS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosion_with_reverberation.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Heavy%20explosion%20with%20reverberation_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Heavy explosion with reverberation_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosions_2_takes.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Heavy%20explosions%3B%202%20takes_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Heavy explosions; 2 takes_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_sharp_explosion_with_reverb.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Heavy%20sharp%20explosion%20with%20reverb_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Heavy sharp explosion with reverb_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Napalm_bomb_explosion.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Napalm%20bomb%20explosion_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Napalm bomb explosion_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_EXPLOSIONS/EXPLReal_Single_heavy_explosions_1.flac": {
+   "url": "https://archive.org/download/SSE_Library_EXPLOSIONS/REAL/EXPLReal_Single%20heavy%20explosions%201_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_EXPLOSIONS",
+   "title": "REAL/EXPLReal_Single heavy explosions 1_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_FIRE/FIREBrst_Flame_thrower.flac": {
+   "url": "https://archive.org/download/SSE_Library_FIRE/BURST/FIREBrst_Flame%20thrower_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_FIRE",
+   "title": "BURST/FIREBrst_Flame thrower_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac": {
+   "url": "https://archive.org/download/SSE_Library_FIRE/BURNING/FIREBurn_Fire%20burning%20with%20rumble%3B%20without%20crackle_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_FIRE",
+   "title": "BURNING/FIREBurn_Fire burning with rumble; without crackle_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_FIRE/FIREBurn_Heavy_fire_crackle.flac": {
+   "url": "https://archive.org/download/SSE_Library_FIRE/BURNING/FIREBurn_Heavy%20fire%20crackle_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_FIRE",
+   "title": "BURNING/FIREBurn_Heavy fire crackle_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_FIRE/FIREGas_Igniting_gas_jets_trike_and_gas_flame.flac": {
+   "url": "https://archive.org/download/SSE_Library_FIRE/GAS/FIREGas_Igniting%20gas%20jets%3B%20trike%20and%20gas%20flame_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_FIRE",
+   "title": "GAS/FIREGas_Igniting gas jets; trike and gas flame_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_FIRE/FIREWhsh_Flare_whoosh.flac": {
+   "url": "https://archive.org/download/SSE_Library_FIRE/WHOOSH/FIREWhsh_Flare%20whoosh_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_FIRE",
+   "title": "WHOOSH/FIREWhsh_Flare whoosh_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNArtl_Bazooka_shooting.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/ARTILLERY/GUNArtl_Bazooka%20shooting_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "ARTILLERY/GUNArtl_Bazooka shooting_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNArtl_Bazooka_shot.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/ARTILLERY/GUNArtl_Bazooka%20shot_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "ARTILLERY/GUNArtl_Bazooka shot_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNArtl_Mortar_Fire_long_reverb.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/ARTILLERY/GUNArtl_Mortar%20Fire%3B%20long%20reverb_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "ARTILLERY/GUNArtl_Mortar Fire; long reverb_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNArtl_Mortar_fire.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/ARTILLERY/GUNArtl_Mortar%20fire_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "ARTILLERY/GUNArtl_Mortar fire_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNCano_6_inch_navel_cannon_fired_up_close.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/CANNON/GUNCano_6%20inch%20navel%20cannon%20fired%20up%20close_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "CANNON/GUNCano_6 inch navel cannon fired up close_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNCano_8_gun_cannon.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/CANNON/GUNCano_8%3F%20gun%3B%20cannon_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "CANNON/GUNCano_8? gun; cannon_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNCano_8_inch_navel_cannon_fired_with_shell_whines.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/CANNON/GUNCano_8%20inch%20navel%20cannon%20fired%20with%20shell%20whines_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "CANNON/GUNCano_8 inch navel cannon fired with shell whines_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNCano_Big_cannon_with_reverb.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/CANNON/GUNCano_Big%20cannon%20with%20reverb_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "CANNON/GUNCano_Big cannon with reverb_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNCano_Cannon_shot.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/CANNON/GUNCano_Cannon%20shot_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "CANNON/GUNCano_Cannon shot_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNMech_Cock_and_fire_empty_rifle_many_takes.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/MECHANISM/GUNMech_Cock%20and%20fire%20empty%20rifle%3B%20many%20takes_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "MECHANISM/GUNMech_Cock and fire empty rifle; many takes_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/MECHANISM/GUNMech_Cocking%20bolt%20action%20rifle%3B%20indoors_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "MECHANISM/GUNMech_Cocking bolt action rifle; indoors_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNMech_Loading_a_clip_into_a_rifle.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/MECHANISM/GUNMech_Loading%20a%20clip%20into%20a%20rifle_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "MECHANISM/GUNMech_Loading a clip into a rifle_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNMech_Loading_shotgun_indoors.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/MECHANISM/GUNMech_Loading%20shotgun%3B%20indoors_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "MECHANISM/GUNMech_Loading shotgun; indoors_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNMisc-FLARE_Flare_gun_fires.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/MISC/GUNMisc-FLARE_Flare%20gun%20fires_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "MISC/GUNMisc-FLARE_Flare gun fires_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/MISC/GUNMisc-TEAR%20GAS_Tear%20gas%20gun_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "MISC/GUNMisc-TEAR GAS_Tear gas gun_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNRif_Elephant_gun_being_shot_by_British_soldiers.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/RIFLE/GUNRif_Elephant%20gun%20being%20shot%20by%20British%20soldiers_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "RIFLE/GUNRif_Elephant gun being shot by British soldiers_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_GUNS/GUNShotg_Gun_Shot_very_big.flac": {
+   "url": "https://archive.org/download/SSE_Library_GUNS/SHOTGUN/GUNShotg_Gun%20Shot%3B%20very%20big_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_GUNS",
+   "title": "SHOTGUN/GUNShotg_Gun Shot; very big_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac": {
+   "url": "https://archive.org/download/SSE_Library_ICE/CRASH%20%26%20DEBRIS/ICECrsh_Dropping%20large%20piece%20of%20ice%20onto%20cement%3B_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ICE",
+   "title": "CRASH & DEBRIS/ICECrsh_Dropping large piece of ice onto cement;_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_MACHINES/MACHCnst_Power_riveting_on_steel_building.flac": {
+   "url": "https://archive.org/download/SSE_Library_MACHINES/CONSTRUCTION/MACHCnst_Power%20riveting%20on%20steel%20building_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_MACHINES",
+   "title": "CONSTRUCTION/MACHCnst_Power riveting on steel building_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_MACHINES/MACHInd_Generator_building.flac": {
+   "url": "https://archive.org/download/SSE_Library_MACHINES/INDUSTRIAL/MACHInd_Generator%20building_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_MACHINES",
+   "title": "INDUSTRIAL/MACHInd_Generator building_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_MECHANICAL/MECHClik_Metal_clicks_several_takes.flac": {
+   "url": "https://archive.org/download/SSE_Library_MECHANICAL/CLICK/MECHClik_Metal%20clicks%3B%20several%20takes_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_MECHANICAL",
+   "title": "CLICK/MECHClik_Metal clicks; several takes_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/CRASH%20%26%20DEBRIS/METLCrsh_Heavy%20metal%20objets%20crashing%20on%20stone%20floor%3B_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "CRASH & DEBRIS/METLCrsh_Heavy metal objets crashing on stone floor;_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLCrsh_Large_hard_metal_crash_optical.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/CRASH%20%26%20DEBRIS/METLCrsh_Large%20hard%20metal%20crash%3B%20optical_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "CRASH & DEBRIS/METLCrsh_Large hard metal crash; optical_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLImpt_Blacksmith_hitting_anvil_with_hammer_two.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Blacksmith%20hitting%20anvil%20with%20hammer%3B%20two_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "IMPACT/METLImpt_Blacksmith hitting anvil with hammer; two_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLImpt_Car_crash_metal_sweetener.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Car%20crash%20metal%20sweetener_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "IMPACT/METLImpt_Car crash metal sweetener_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Metal%20barrel%20being%20hit%20with%20wooden%20hammer%3B_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "IMPACT/METLImpt_Metal barrel being hit with wooden hammer;_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Metal%20hits%20against%20metal%3B%20foley_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "IMPACT/METLImpt_Metal hits against metal; foley_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLImpt_Metal_objects_hitting_and_fall.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Metal%20objects%20hitting%20and%20fall_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "IMPACT/METLImpt_Metal objects hitting and fall_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Shooting%20gallery%20or%20anvil_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "IMPACT/METLImpt_Shooting gallery or anvil_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLMisc-CAR_CRUSHER_Car_body_crushed_by_machine_leaks_and_moans.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/MISC/METLMisc-CAR%20CRUSHER_Car%20body%20crushed%20by%20machine%3B%20leaks%20and%20moans_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "MISC/METLMisc-CAR CRUSHER_Car body crushed by machine; leaks and moans_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_METAL/METLMvmt-GIRDERS_Steel_girders_wrench_and_tear_creaking_metal.flac": {
+   "url": "https://archive.org/download/SSE_Library_METAL/MOVEMENT/METLMvmt-GIRDERS_Steel%20girders%20wrench%20and%20tear%3B%20creaking%20metal_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_METAL",
+   "title": "MOVEMENT/METLMvmt-GIRDERS_Steel girders wrench and tear; creaking metal_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_MOTORS/MOTRComb_Large_industrial_generator_starting_up.flac": {
+   "url": "https://archive.org/download/SSE_Library_MOTORS/COMBUSTION/MOTRComb_Large%20industrial%20generator%20starting%20up_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_MOTORS",
+   "title": "COMBUSTION/MOTRComb_Large industrial generator starting up_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_MOTORS/MOTRSrvo_Spaceship_servo_motors_from_2010.flac": {
+   "url": "https://archive.org/download/SSE_Library_MOTORS/SERVO/MOTRSrvo_Spaceship%20servo%20motors%20from%202010_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_MOTORS",
+   "title": "SERVO/MOTRSrvo_Spaceship servo motors from 2010_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_MOTORS/MOTRTurb_Engine_room_high_whine_from_turbines.flac": {
+   "url": "https://archive.org/download/SSE_Library_MOTORS/TURBINE/MOTRTurb_Engine%20room%3B%20high%20whine%20from%20turbines_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_MOTORS",
+   "title": "TURBINE/MOTRTurb_Engine room; high whine from turbines_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  },
+  "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac": {
+   "url": "https://archive.org/download/SSE_Library_ROCKS/CRASH%20%26%20DEBRIS/ROCKCrsh_Heavy%20stone%20falling%20onto%20stone_CS_USC.flac",
+   "page": "https://archive.org/details/SSE_Library_ROCKS",
+   "title": "CRASH & DEBRIS/ROCKCrsh_Heavy stone falling onto stone_CS_USC.flac",
+   "license": "CC0 1.0",
+   "author": "USC Cinematic Arts / Sunset Editorial（Craig Smith 典藏）"
+  }
+ },
+ "uses": {
+  "w_bamboo": [
+   "firearm/AK-47_C_28P.wav",
+   "firearm/AR-15_D_32P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Guns_Machine/R12-06-Machine_Gun_Single_Shots.flac"
+  ],
+  "w_beads": [
+   "firearm/AK-47_C_28P.wav",
+   "firearm/SKS_U_19P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Guns_Machine/R12-06-Machine_Gun_Single_Shots.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac"
+  ],
+  "w_tempest": [
+   "firearm/Mosin_Nagant_M_26P.wav",
+   "firearm/SKS_U_19P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-02_37mm_Anti-Tank_Gun.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac"
+  ],
+  "w_trio": [
+   "firearm/AR-15_D_24P.wav",
+   "firearm/SKS_U_14P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_35_Gun_Shots/G35-14-Booming_Rifle_Blasts.flac"
+  ],
+  "w_hammer": [
+   "firearm/Marlin_336_I_17P.wav",
+   "firearm/Mosin_Nagant_M_21P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-02_37mm_Anti-Tank_Gun.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Guns_Misc/R12-24-Rifle_Cocking_Close.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac"
+  ],
+  "w_pike": [
+   "firearm/Mosin_Nagant_M_26P.wav",
+   "firearm/Tikka_W_24P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_35_Gun_Shots/G35-14-Booming_Rifle_Blasts.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_GUNS/GUNCano_6_inch_navel_cannon_fired_up_close.flac"
+  ],
+  "w_buck": [
+   "firearm/Model_12_K_22P.wav",
+   "firearm/Nova_O_21P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_35_Gun_Shots/G35-03-Shotgun_Blasts.flac",
+   "usc/Red_Library_Guns_Misc/R12-26-Guns_Cocking.flac"
+  ],
+  "w_shard": [
+   "firearm/Mossberg_N_26P.wav",
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Guns_Misc/R11-57-Shotgun_Blast.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Loading_shotgun_indoors.flac"
+  ],
+  "w_maw": [
+   "firearm/Model_12_K_17P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_GUNS/GUNShotg_Gun_Shot_very_big.flac"
+  ],
+  "w_stitch": [
+   "firearm/PPSh_P_30P.wav",
+   "firearm/Tikka_W_24P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_GUNS/GUNRif_Elephant_gun_being_shot_by_British_soldiers.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "w_rail": [
+   "firearm/Mosin_Nagant_M_26P.wav",
+   "firearm/Savage_10_.300_Blackout_T_27P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac",
+   "usc/SSE_Library_GUNS/GUNCano_8_inch_navel_cannon_fired_with_shell_whines.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "w_cracker": [
+   "firearm/Model_12_K_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Small_rocket_launch.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Bazooka_shooting.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-FLARE_Flare_gun_fires.flac"
+  ],
+  "w_volley": [
+   "firearm/Mossberg_N_26P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-25-Bazooka.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Small_rocket_launch.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_bell": [
+   "firearm/Mossberg_N_30P.wav",
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Bazooka_shot.flac",
+   "usc/SSE_Library_GUNS/GUNCano_Cannon_shot.flac"
+  ],
+  "w_swarm": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-FLARE_Flare_gun_fires.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_kite": [
+   "firearm/Model_12_K_22P.wav",
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Bazooka_shooting.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-FLARE_Flare_gun_fires.flac"
+  ],
+  "w_hive": [
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-25-Bazooka.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Multiple_rocket_takeoffs_amazing_distortion_.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_wisp": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Aircraft_Jets/R02-42-Jet_Start_Up.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_cruise": [
+   "firearm/Nova_O_17P.wav",
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-25-Bazooka.flac",
+   "usc/Red_Library_Aircraft_Jets/R02-42-Jet_Start_Up.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Mortar_Fire_long_reverb.flac"
+  ],
+  "w_hound": [
+   "firearm/Mossberg_N_30P.wav",
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Aircraft_Jets/R02-42-Jet_Start_Up.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Bazooka_shot.flac",
+   "usc/SSE_Library_GUNS/GUNCano_8_gun_cannon.flac"
+  ],
+  "w_lob": [
+   "firearm/Model_12_K_22P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-29-Mortar_Gun.flac",
+   "usc/Red_Library_Metal/R16-34-Banging_Metal_Pipe.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Mortar_fire.flac"
+  ],
+  "w_anvil": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-29-Mortar_Gun.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Mortar_Fire_long_reverb.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "w_rain": [
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-05-Large_Gun_Firing.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Mortar_fire.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "w_caltrop": [
+   "firearm/Model_12_K_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R27-39-Metal_Clanks_and_Hits.flac",
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_ripsaw": [
+   "firearm/Marlin_336_I_17P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_35_Gun_Shots/G35-03-Shotgun_Blasts.flac",
+   "usc/Red_Library_Machines_2/R21-36-Vari-Speed_Motor.flac",
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "w_kiku": [
+   "firearm/Model_12_K_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_FIRE/FIREWhsh_Flare_whoosh.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Mortar_Fire_long_reverb.flac",
+   "usc/SSE_Library_GUNS/GUNCano_Big_cannon_with_reverb.flac"
+  ],
+  "w_spit": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_blight": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-29-Mortar_Gun.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac"
+  ],
+  "w_plague": [
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-05-Large_Gun_Firing.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_GUNS/GUNArtl_Mortar_fire.flac"
+  ],
+  "w_static": [
+   "firearm/PPSh_P_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "w_tesla": [
+   "firearm/Marlin_336_I_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Tesla_coil_sparking_and_humming.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "w_null": [
+   "firearm/Mosin_Nagant_M_26P.wav",
+   "usc/GOLD_TAPE_32_Electricity/G32-01-Giant_Electrical_Discharge.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_sharp_explosion_with_reverb.flac"
+  ],
+  "w_bolas": [
+   "firearm/Marlin_336_I_22P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_CHAINS/CHAINMvmt_Rattling_chains_or_spurs_high_metal_clinks.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_gaff": [
+   "firearm/Arisaka_E_18P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-02_37mm_Anti-Tank_Gun.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R08-55-Metal_Clanks.flac",
+   "usc/SSE_Library_CHAINS/CHAINMvmt_Rattling_chains_or_spurs_high_metal_clinks.flac"
+  ],
+  "w_frost": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Nature_Wind/R27-28-Big_Cold_Winter_Wind.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_AIR/AIRHiss_Air_nozzle_spraying_this_way_and_that.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac"
+  ],
+  "w_needle": [
+   "firearm/AR-15_D_24P.wav",
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "w_quasar": [
+   "firearm/Savage_10_.300_Blackout_T_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-02_37mm_Anti-Tank_Gun.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Fire/R27-33-Torch_Pulled_Back_and_Forth.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "w_dragon": [
+   "firearm/Model_12_K_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Fire/R27-33-Torch_Pulled_Back_and_Forth.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Napalm_bomb_explosion.flac"
+  ],
+  "w_vortex": [
+   "firearm/Arisaka_E_18P.wav",
+   "usc/GOLD_TAPE_32_Electricity/G32-01-Giant_Electrical_Discharge.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R28-07-Big_Blasts_of_Air.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_sharp_explosion_with_reverb.flac"
+  ],
+  "w_nova": [
+   "firearm/Mosin_Nagant_M_26P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_32_Electricity/G32-01-Giant_Electrical_Discharge.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Explosions/R30-06-Big_Crisp_Explosions.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac"
+  ],
+  "w_judge": [
+   "firearm/Mossberg_N_30P.wav",
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Explosions/R09-52-Huge_Explosion_with_Long_Decay.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac",
+   "usc/SSE_Library_GUNS/GUNCano_Big_cannon_with_reverb.flac"
+  ],
+  "w_glaze": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R30-13-Lighting_Gas_Torch_and_Rising_Hiss.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_FIRE/FIREBrst_Flame_thrower.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac",
+   "usc/SSE_Library_FIRE/FIREGas_Igniting_gas_jets_trike_and_gas_flame.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "w_torch": [
+   "firearm/Mossberg_N_26P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R30-13-Lighting_Gas_Torch_and_Rising_Hiss.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_FIRE/FIREBrst_Flame_thrower.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac",
+   "usc/SSE_Library_FIRE/FIREGas_Igniting_gas_jets_trike_and_gas_flame.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-FLARE_Flare_gun_fires.flac"
+  ],
+  "w_inferno": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R30-13-Lighting_Gas_Torch_and_Rising_Hiss.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Napalm_bomb_explosion.flac",
+   "usc/SSE_Library_FIRE/FIREBrst_Flame_thrower.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac",
+   "usc/SSE_Library_FIRE/FIREGas_Igniting_gas_jets_trike_and_gas_flame.flac"
+  ],
+  "w_leech": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac"
+  ],
+  "w_jade": [
+   "firearm/Savage_10_.300_Blackout_T_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Tesla_coil_sparking_and_humming.flac"
+  ],
+  "w_drill": [
+   "firearm/Marlin_336_I_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Machines_2/R21-36-Vari-Speed_Motor.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac"
+  ],
+  "w_sunlance": [
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R30-13-Lighting_Gas_Torch_and_Rising_Hiss.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Tesla_coil_sparking_and_humming.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "s_boom_L": [
+   "firearm/Model_12_K_17P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-16-Explosion_with_Metallic_Debris.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Grenade_explodes.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac"
+  ],
+  "s_boom_M": [
+   "firearm/Model_12_K_17P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-16-Explosion_with_Metallic_Debris.flac",
+   "usc/Red_Library_Explosions/R30-06-Big_Crisp_Explosions.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Explosion_with_falling_debris.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Single_heavy_explosions_1.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac"
+  ],
+  "s_boom_H": [
+   "firearm/Model_12_K_17P.wav",
+   "firearm/Mossberg_N_30P.wav",
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-16-Explosion_with_Metallic_Debris.flac",
+   "usc/Red_Library_Explosions/R09-53-Huge_Explosion.flac",
+   "usc/Red_Library_Explosions/R30-06-Big_Crisp_Explosions.flac",
+   "usc/Red_Library_Explosions/R30-07-Big_Explosions_Some_Debris.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac"
+  ],
+  "s_death": [
+   "firearm/Mossberg_N_30P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Explosions/R09-52-Huge_Explosion_with_Long_Decay.flac",
+   "usc/Red_Library_Explosions/R29-33-Large_Explosion_with_Metal_and_Glass_Debris.flac",
+   "usc/Red_Library_Explosions/R30-06-Big_Crisp_Explosions.flac",
+   "usc/Red_Library_Explosions/R30-07-Big_Explosions_Some_Debris.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosion_with_reverberation.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Car_crash_metal_sweetener.flac",
+   "usc/SSE_Library_METAL/METLMisc-CAR_CRUSHER_Car_body_crushed_by_machine_leaks_and_moans.flac"
+  ],
+  "s_part": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-16-Explosion_with_Metallic_Debris.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Large_hard_metal_crash_optical.flac",
+   "usc/SSE_Library_METAL/METLImpt_Car_crash_metal_sweetener.flac"
+  ],
+  "s_fixed": [
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac"
+  ],
+  "s_hit_mech_kin": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/SSE_Library_BULLETS/BLLTImpt_Shooting_gallery_hitting_metal_targets.flac",
+   "usc/SSE_Library_BULLETS/BLLTRico_Rifle_ricochets.flac",
+   "usc/SSE_Library_METAL/METLImpt_Blacksmith_hitting_anvil_with_hammer_two.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_hit_mech_eng": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/SSE_Library_BULLETS/BLLTImpt_Shooting_gallery_hitting_metal_targets.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_hit_mech_exp": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_BULLETS/BLLTImpt_Shooting_gallery_hitting_metal_targets.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Grenade_explodes.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_objects_hitting_and_fall.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_hit_shield_kin": [
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac"
+  ],
+  "s_hit_shield_eng": [
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac"
+  ],
+  "s_hit_shield_exp": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Grenade_explodes.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_objects_hitting_and_fall.flac"
+  ],
+  "s_hit_ground_kin": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_hit_ground_eng": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_hit_ground_exp": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Grenade_explodes.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_objects_hitting_and_fall.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_hit_wall_kin": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_BULLETS/BLLTRico_Rifle_ricochets.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_hit_wall_eng": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_hit_wall_exp": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Grenade_explodes.flac",
+   "usc/SSE_Library_ICE/ICECrsh_Dropping_large_piece_of_ice_onto_cement_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_objects_hitting_and_fall.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_siren": [
+   "usc/SSE_Library_ALARMS/ALRMSirn_Single_air_raid_siren.flac"
+  ],
+  "s_bounce": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_BULLETS/BLLTRico_Rifle_ricochets.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_split": [
+   "firearm/AR-15_D_32P.wav",
+   "firearm/Mosin_Nagant_M_21P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Multiple_rocket_takeoffs_amazing_distortion_.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Explosion_bomb_or_shell.flac"
+  ],
+  "s_mine": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cock_and_fire_empty_rifle_many_takes.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "s_well": [
+   "usc/GOLD_TAPE_32_Electricity/G32-01-Giant_Electrical_Discharge.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R28-07-Big_Blasts_of_Air.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosion_with_reverberation.flac"
+  ],
+  "s_orbital": [
+   "firearm/Mossberg_N_30P.wav",
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Explosions/R30-06-Big_Crisp_Explosions.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac"
+  ],
+  "s_blink": [
+   "firearm/Savage_10_.300_Blackout_T_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac"
+  ],
+  "s_rewind": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac"
+  ],
+  "s_mark": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Guns_Misc/R12-26-Guns_Cocking.flac",
+   "usc/SSE_Library_METAL/METLImpt_Blacksmith_hitting_anvil_with_hammer_two.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_grapple": [
+   "firearm/Marlin_336_I_22P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_CHAINS/CHAINMvmt_Rattling_chains_or_spurs_high_metal_clinks.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Large_hard_metal_crash_optical.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "s_reflect": [
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_BULLETS/BLLTRico_Rifle_ricochets.flac",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_drone": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac"
+  ],
+  "s_st_burn": [
+   "usc/SSE_Library_FIRE/FIREBurn_Heavy_fire_crackle.flac",
+   "usc/SSE_Library_FIRE/FIREGas_Igniting_gas_jets_trike_and_gas_flame.flac"
+  ],
+  "s_st_acid": [
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_AIR/AIRHiss_Air_nozzle_spraying_this_way_and_that.flac"
+  ],
+  "s_st_emp": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Huge_hissing_electric_sparks_nearby.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Tesla_coil_sparking_and_humming.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "s_st_root": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_CHAINS/CHAINMvmt_Rattling_chains_or_spurs_high_metal_clinks.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac"
+  ],
+  "s_step_L": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R16-35-Metal_Thump.flac",
+   "usc/Red_Library_Sci-Fi/R29-58-Huge_Drum_or_Fantasy_Footsteps..flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac",
+   "usc/SSE_Library_MOTORS/MOTRSrvo_Spaceship_servo_motors_from_2010.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_step_M": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R16-35-Metal_Thump.flac",
+   "usc/Red_Library_Sci-Fi/R29-58-Huge_Drum_or_Fantasy_Footsteps..flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac",
+   "usc/SSE_Library_MOTORS/MOTRSrvo_Spaceship_servo_motors_from_2010.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_step_H": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R16-35-Metal_Thump.flac",
+   "usc/Red_Library_Sci-Fi/R29-58-Huge_Drum_or_Fantasy_Footsteps..flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac",
+   "usc/SSE_Library_MOTORS/MOTRSrvo_Spaceship_servo_motors_from_2010.flac",
+   "usc/SSE_Library_ROCKS/ROCKCrsh_Heavy_stone_falling_onto_stone.flac"
+  ],
+  "s_servo": [
+   "usc/SSE_Library_MOTORS/MOTRSrvo_Spaceship_servo_motors_from_2010.flac"
+  ],
+  "s_land": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosions_2_takes.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Car_crash_metal_sweetener.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "s_jet": [
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher_long_blast.flac"
+  ],
+  "s_reload": [
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Loading_a_clip_into_a_rifle.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Loading_shotgun_indoors.flac"
+  ],
+  "s_empty": [
+   "usc/SSE_Library_GUNS/GUNMech_Cock_and_fire_empty_rifle_many_takes.flac"
+  ],
+  "s_cast": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac",
+   "usc/SSE_Library_MOTORS/MOTRComb_Large_industrial_generator_starting_up.flac"
+  ],
+  "s_charge": [
+   "usc/GOLD_TAPE_32_Electricity/G32-01-Giant_Electrical_Discharge.flac",
+   "usc/SSE_Library_MOTORS/MOTRTurb_Engine_room_high_whine_from_turbines.flac"
+  ],
+  "s_shieldUp": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R15-05-Clanging_Metal.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECZap_Machine_made_electrical_lightning_explosions.flac"
+  ],
+  "s_hitme": [
+   "firearm/Nova_O_21P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R15-07-Metal_Clangs_and_Hollow_Hits.flac",
+   "usc/SSE_Library_METAL/METLImpt_Car_crash_metal_sweetener.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "s_ding": [
+   "usc/SSE_Library_BULLETS/BLLTImpt_Shooting_gallery_hitting_metal_targets.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cock_and_fire_empty_rifle_many_takes.flac"
+  ],
+  "s_crit": [
+   "firearm/Carl_Gustav_M45_G_33P.wav",
+   "usc/SSE_Library_METAL/METLImpt_Shooting_gallery_or_anvil.flac"
+  ],
+  "s_killd": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-03-Grenades_Exploding.flac",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_METAL/METLImpt_Blacksmith_hitting_anvil_with_hammer_two.flac"
+  ],
+  "s_pop": [
+   "usc/SSE_Library_BULLETS/BLLTImpt_50_cal_Browning_machine_gun_bullet_impacts.flac",
+   "usc/SSE_Library_GUNS/GUNMisc-TEAR_GAS_Tear_gas_gun.flac"
+  ],
+  "s_hover": [
+   "usc/SSE_Library_GUNS/GUNMech_Cock_and_fire_empty_rifle_many_takes.flac"
+  ],
+  "s_tick": [
+   "usc/SSE_Library_BULLETS/BLLTShel_Loading_cartridges_into_a_rifle.flac"
+  ],
+  "s_ui": [
+   "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac",
+   "usc/SSE_Library_MECHANICAL/MECHClik_Metal_clicks_several_takes.flac"
+  ],
+  "s_tab": [
+   "usc/Red_Library_Guns_Misc/R12-24-Rifle_Cocking_Close.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac"
+  ],
+  "s_back": [
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_GUNS/GUNMech_Cocking_bolt_action_rifle_indoors.flac"
+  ],
+  "s_equip": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_DOORS/DOORElec_Electric_garage_door_motor_open_close.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "s_wrench": [
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_hits_against_metal_foley.flac"
+  ],
+  "s_crateShake": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac"
+  ],
+  "s_crateOpen": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Air_Industry/R28-07-Big_Blasts_of_Air.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Carbon_dioxide_fire_extinguisher.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac"
+  ],
+  "s_gate": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Machines_2/R29-15-Huge_Industrial_Machine_or_Tram.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac"
+  ],
+  "s_lift": [
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_DOORS/DOORElec_Electric_garage_door_motor_open_close.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac"
+  ],
+  "s_spray": [
+   "usc/Red_Library_Metal/R27-39-Metal_Clanks_and_Hits.flac",
+   "usc/SSE_Library_AIR/AIRHiss_Air_nozzle_spraying_this_way_and_that.flac"
+  ],
+  "s_clank": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Metal/R16-34-Banging_Metal_Pipe.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "s_weld": [
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcing_and_sparking.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac"
+  ],
+  "s_crateIn": [
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Multiple_rocket_takeoffs_amazing_distortion_.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac"
+  ],
+  "s_crateLand": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosions_2_takes.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Large_hard_metal_crash_optical.flac",
+   "usc/SSE_Library_METAL/METLImpt_Car_crash_metal_sweetener.flac"
+  ],
+  "s_coin": [
+   "usc/SSE_Library_BULLETS/BLLTShel_Ejecting_shells_from_357_magnum_pistol.flac"
+  ],
+  "l_burn": [
+   "usc/Red_Library_Air_Industry/R30-13-Lighting_Gas_Torch_and_Rising_Hiss.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Heavy_fire_crackle.flac"
+  ],
+  "l_acid": [
+   "usc/Red_Library_Air_Industry/R17-01-Pressurized_Air.flac",
+   "usc/SSE_Library_AIR/AIRHiss_Air_nozzle_spraying_this_way_and_that.flac"
+  ],
+  "l_emp": [
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcs_arcing_metal_vibration_squeals.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac"
+  ],
+  "l_pull": [
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac"
+  ],
+  "l_rotor": [
+   "usc/Red_Library_Machines_2/R21-36-Vari-Speed_Motor.flac",
+   "usc/SSE_Library_MOTORS/MOTRTurb_Engine_room_high_whine_from_turbines.flac"
+  ],
+  "l_root": [
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac",
+   "usc/SSE_Library_METAL/METLMvmt-GIRDERS_Steel_girders_wrench_and_tear_creaking_metal.flac"
+  ],
+  "l_dome": [
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Tesla_coil_sparking_and_humming.flac"
+  ],
+  "l_jet": [
+   "nasa/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "usc/Red_Library_Aircraft_Jets/R02-42-Jet_Start_Up.flac"
+  ],
+  "l_engine": [
+   "usc/Red_Library_Machines_2/R29-15-Huge_Industrial_Machine_or_Tram.flac",
+   "usc/SSE_Library_MACHINES/MACHInd_Generator_building.flac"
+  ],
+  "l_repair": [
+   "usc/SSE_Library_ELECTRICITY/ELECArc_Electrical_arcing_and_sparking.flac",
+   "usc/SSE_Library_ELECTRICITY/ELECSprk_Loud_electrical_effect_sparks_and_hum.flac"
+  ],
+  "l_hangar": [
+   "usc/Red_Library_Machines_2/R29-15-Huge_Industrial_Machine_or_Tram.flac",
+   "usc/Red_Library_Metal/R16-34-Banging_Metal_Pipe.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac",
+   "usc/SSE_Library_MACHINES/MACHCnst_Power_riveting_on_steel_building.flac",
+   "usc/SSE_Library_MACHINES/MACHInd_Generator_building.flac"
+  ],
+  "l_salt": [
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/Red_Library_Nature_Wind/R27-28-Big_Cold_Winter_Wind.flac"
+  ],
+  "l_kiln": [
+   "usc/Red_Library_Fire/R09-60-Furnace_Flame.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Fire_burning_with_rumble_without_crackle.flac",
+   "usc/SSE_Library_FIRE/FIREBurn_Heavy_fire_crackle.flac",
+   "usc/SSE_Library_METAL/METLImpt_Blacksmith_hitting_anvil_with_hammer_two.flac",
+   "usc/SSE_Library_METAL/METLImpt_Metal_barrel_being_hit_with_wooden_hammer_.flac"
+  ],
+  "l_port": [
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/SSE_Library_CHAINS/CHAINMvmt_Rattling_chains_or_spurs_high_metal_clinks.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac",
+   "usc/SSE_Library_DOORS/DOORSlid_Sliding_boxcar_door_could_be_any_sliding.flac",
+   "usc/SSE_Library_MACHINES/MACHInd_Generator_building.flac",
+   "usc/SSE_Library_METAL/METLMvmt-GIRDERS_Steel_girders_wrench_and_tear_creaking_metal.flac"
+  ],
+  "l_city": [
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/SSE_Library_AIRCRAFT/AERORckt_Atlas_missile_launch.flac",
+   "usc/SSE_Library_EXPLOSIONS/EXPLReal_Heavy_explosion_with_reverberation.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Heavy_metal_objets_crashing_on_stone_floor_.flac"
+  ],
+  "l_snow": [
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/Red_Library_Nature_Wind/R27-28-Big_Cold_Winter_Wind.flac"
+  ],
+  "m_war_bass": [],
+  "m_war_drum": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Sci-Fi/R29-58-Huge_Drum_or_Fantasy_Footsteps..flac"
+  ],
+  "m_war_pad": [],
+  "m_war_metal": [
+   "firearm/AR-15_D_32P.wav",
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_METAL/METLCrsh_Large_hard_metal_crash_optical.flac",
+   "usc/SSE_Library_METAL/METLImpt_Blacksmith_hitting_anvil_with_hammer_two.flac"
+  ],
+  "m_war_arp": [],
+  "m_war_brass": [],
+  "m_hall_pad": [],
+  "m_hall_bell": [],
+  "m_hall_pulse": [
+   "firearm/Nova_O_17P.wav",
+   "usc/GOLD_TAPE_33_Explosions_and_War/G33-15-Five_Loud_Bursts.flac",
+   "usc/Red_Library_Sci-Fi/R29-58-Huge_Drum_or_Fantasy_Footsteps..flac",
+   "usc/Red_Library_Tools/R18-01-Large_Ratchet_Turn_and_Spin.flac",
+   "usc/SSE_Library_DOORS/DOORPrisn_Jail_door_squeak_could_be_other_large_door.flac"
+  ],
+  "l_hook": [
+   "usc/Red_Library_Metal/R16-34-Banging_Metal_Pipe.flac",
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/SSE_Library_AIR/AIRBrst_Steam_or_fire_extinguisher_blasts.flac",
+   "usc/SSE_Library_MACHINES/MACHInd_Generator_building.flac",
+   "usc/SSE_Library_METAL/METLMvmt-GIRDERS_Steel_girders_wrench_and_tear_creaking_metal.flac"
+  ],
+  "l_dam": [
+   "usc/Red_Library_Fire/R09-60-Furnace_Flame.flac",
+   "usc/Red_Library_Nature_Wind/R22-11-Blustery_Wind_Loop.flac",
+   "usc/SSE_Library_MACHINES/MACHInd_Generator_building.flac"
+  ]
+ }
+}

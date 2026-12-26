@@ -1,0 +1,26 @@
+[Unit]
+Description=KILNHEART multiplayer (accounts, matchmaking, battles)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=kiln
+Group=kiln
+WorkingDirectory=/srv/kilnheart/app
+EnvironmentFile=/etc/kilnheart.env
+Environment=ARENA_NET_HOST=127.0.0.1 ARENA_NET_PORT=8091 ARENA_NET_PROXY=1 ARENA_NET_DATA=/srv/kilnheart/data
+ExecStart=/usr/bin/env node net/server.mjs
+Restart=always
+RestartSec=2
+# 收到停止訊號後留時間把帳號檔寫完
+TimeoutStopSec=20
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/srv/kilnheart/data
+CapabilityBoundingSet=
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target

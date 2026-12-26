@@ -1,0 +1,18 @@
+/* 英日介面的版面修正；中文不吃這份。原則：先縮短譯文，縮不了才改版面。
+   放在 js/ 是因為伺服器白名單只外送固定幾個根目錄檔 */
+:root[lang=en] .nav small{display:none}
+:root[lang=en] .mt{grid-template-columns:84px 1fr auto auto}
+:root[lang=en] .tabs button{font-size:12.5px;gap:4px}
+:root[lang=en] .tabs .i{width:14px;height:14px}
+:root[lang=en] .res h2{font-family:var(--num);letter-spacing:.01em}
+:root:is([lang=en],[lang=ja]) .tabs button{flex:1 1 auto;white-space:nowrap}
+:root[lang=ja] .tabs button{font-size:12px;gap:4px}:root[lang=ja] .tabs .i{width:14px;height:14px}
+:root:is([lang=en],[lang=ja]) .kd{white-space:nowrap}
+@media (max-width:600px){
+  :root:is([lang=en],[lang=ja]) .wal>button{white-space:nowrap}
+  :root[lang=ja] .gn small{font-size:10px;letter-spacing:-.05em;white-space:nowrap}
+  :root:is([lang=en],[lang=ja]) .tile .tx>b i{display:block;margin:1px 0 0}
+  :root[lang=en] .who b{font:600 16px/1.2 var(--num)}
+}
+/* 六個頁籤加英文字，窄螢幕放不下圖示 */
+@media (max-width:480px){:root[lang=en] .tabs .i{display:none}}

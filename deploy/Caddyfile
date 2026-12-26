@@ -1,0 +1,19 @@
+# 把 play.example.com 換成正式網域。Caddy 會自動申請與更新 TLS 憑證。
+play.example.com {
+	encode zstd gzip
+	# 連線對戰：同網域 /net 轉到 8091，WebSocket 自動升級。
+	# net/server.mjs 只信最右邊那個 X-Forwarded-For，這裡覆寫成真正的來源，玩家自己帶的標頭無效
+	handle /net {
+		reverse_proxy 127.0.0.1:8091 {
+			header_up X-Forwarded-For {remote_host}
+		}
+	}
+	# 後端資料夾與工具不對外
+	@hidden path /net/* /test/* /tools/* /deploy/* /.* *.py *.md
+	handle @hidden {
+		respond 404
+	}
+	handle {
+		reverse_proxy 127.0.0.1:8090
+	}
+}

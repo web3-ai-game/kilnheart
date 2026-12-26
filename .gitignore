@@ -1,0 +1,13 @@
+assets/
+tools/src/
+tools/blender/.lock/
+net/data*/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.tgz
+*.tar.gz
+.DS_Store
+.claude/
