@@ -92,4 +92,8 @@ Company names on props are fictional.
 
 ## License
 
-No license has been chosen yet, so all rights are reserved for now. Third-party files keep the licenses listed above.
+- **Code:** [GNU AGPL-3.0](LICENSE). If you run a modified version for other people over a network, you must offer them its source code.
+- **Original art and voice:** [CC BY-NC 4.0](LICENSE-ASSETS.md), non-commercial use with credit.
+- Third-party files keep the licenses listed under Credits.
+
+Copyright (c) 2026 OECE Studio
