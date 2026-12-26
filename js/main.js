@@ -10,7 +10,7 @@ import { buildHook } from './world_hook.js';
 import { buildDam } from './world_dam.js';
 import { model } from './look.js';
 import { Library, MechView, armsOf } from './mechview.js';
-import { setLang, guess } from './i18n.js';
+import { setLang } from './i18n.js';
 import { Net, NetBattle, errText } from './net.js';
 import { Online } from './online.js';
 import { Battle, RULES, MODES, COL_BAY, tcEase } from './battle.js';
@@ -32,7 +32,7 @@ const ALLY = [.10, .42, 1], FOE = [1, .16, .07], Q = new URLSearchParams(locatio
 
 class App {
   async boot() {
-    const step = (p, t) => { $('#lb').style.width = p+'%'; $('#lt').textContent = t; }; step(6, '啟動顯示卡'); this.s = S.load(); S.tick(this.s, Date.now()); if (LOCAL && Q.get('rich') !== '0') for (const c of ['g', 'k', 'p']) this.s[c] = Math.max(this.s[c], 999999999); S.persist(this.s); let lg = null; try { lg = localStorage.getItem('kiln_lang'); } catch { /* 無痕模式 */ } await setLang(Q.get('lang') || lg || (this.s.games ? 'zh' : guess())); this.net = new Net({ get: () => this.s, set: s => Object.assign(this.s, s) }); this.online = new Online(this); const goo = this.net.googleBack(location.hash); if (goo) history.replaceState(null, '', location.pathname+location.search); const back = this.net.resume(); this.R = new Renderer($('#cv')); await this.R.init(); this.lib = new Library(this.R); this.snd = new Sound(this.s.vol); this.brains = []; this.time = 0; this.maps = {};
+    const step = (p, t) => { $('#lb').style.width = p+'%'; $('#lt').textContent = t; }; this.s = S.load(); S.tick(this.s, Date.now()); if (LOCAL && Q.get('rich') !== '0') for (const c of ['g', 'k', 'p']) this.s[c] = Math.max(this.s[c], 999999999); S.persist(this.s); let lg = null; try { lg = localStorage.getItem('kiln_lang'); } catch { /* 無痕模式 */ } await setLang(Q.get('lang') || lg || 'en'); step(6, '啟動顯示卡'); this.net = new Net({ get: () => this.s, set: s => Object.assign(this.s, s) }); this.online = new Online(this); const goo = this.net.googleBack(location.hash); if (goo) history.replaceState(null, '', location.pathname+location.search); const back = this.net.resume(); this.R = new Renderer($('#cv')); await this.R.init(); this.lib = new Library(this.R); this.snd = new Sound(this.s.vol); this.brains = []; this.time = 0; this.maps = {};
     this.voice = new Voice(this.snd, (t, who) => { const e = $('#sub'); e.hidden = !t; if (t) { e.innerHTML = '<b></b><span></span>'; e.firstChild.textContent = who === 'ops' ? '戰情' : who === 'bay' ? '機庫' : ''; e.lastChild.textContent = t; } });
     this.inp = new Input($('#cv')); this.inp.sens = this.s.sens; this.inp.onpause = () => this.pause(); this.inp.onnolock = () => this.hud.hint('移動滑鼠轉視角，停在左右邊緣會持續轉動'); step(20, '打開機庫'); let n = 0; const tick = p => p.then(v => { step(20+(++n)*24, '打開機庫'); return v; });
     this.stage = new Stage(this); this.ui = new UI(this); this.hud = new Hud(this); await Promise.all([tick(buildHangar(this.R)), tick(this.stage.set(this.ui.trial.entry, true)), tick(model('beacon').then(b => { this.beacon = { prims: Object.values(b).flat() }; }).catch(e => console.error('信標模型缺失', e)))]);

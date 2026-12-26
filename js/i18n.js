@@ -41,5 +41,3 @@ export async function setLang(l) {
   node(document.body); ob = new MutationObserver(L => { for (const m of L) if (m.type === 'childList') m.addedNodes.forEach(node); else if (m.type === 'characterData') text(m.target); else attr(m.target, m.attributeName); });
   ob.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTR });
 }
-/* 第一次開遊戲照瀏覽器語言；舊存檔沿用中文 */
-export const guess = () => { const l = (navigator.language || '').toLowerCase(); return l.startsWith('zh') ? 'zh' : l.startsWith('ja') ? 'ja' : 'en'; };

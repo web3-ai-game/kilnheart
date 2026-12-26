@@ -1,0 +1,11 @@
+name: Idea
+description: Balance, maps, mechs, features
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: What would you add or change, description: Tell us what problem it solves for the player. }
+    validations: { required: true }
+  - type: checkboxes
+    id: build
+    attributes: { label: Who builds it, options: [{ label: "I'd like to work on this myself" }] }

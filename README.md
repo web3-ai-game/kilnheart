@@ -75,6 +75,10 @@ python3 test/brain_test.py
 
 `node test/sim.mjs` runs AI matches for balance and takes longer. `python3 test/sfx_test.py` also needs numpy and ffmpeg.
 
+## Contributing
+
+Pull requests are welcome, AI-assisted ones included. Start with [CONTRIBUTING.md](CONTRIBUTING.md), or just open an issue and tell us what felt bad when you played.
+
 ## Hosting it yourself
 
 `deploy/README.md` (in Chinese) covers a single Ubuntu server with Caddy. All settings live in one environment file; start from `deploy/kilnheart.env.example`. Google sign-in, AI-written bot personalities and payments are optional and stay off until configured. Replace the domain and contact address in `privacy.html` with your own.

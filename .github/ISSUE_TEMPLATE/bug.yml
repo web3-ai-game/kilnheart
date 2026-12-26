@@ -1,0 +1,15 @@
+name: Bug report
+description: Something broke or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: And what did you expect instead? A screenshot or clip helps a lot. }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: Device and browser, placeholder: "iPhone 15, Safari 26 / Windows 11, Chrome 143, RTX 3060" }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: Map and mech, placeholder: "Skyhook, KRAKEN, online match" }
