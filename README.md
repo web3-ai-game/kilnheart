@@ -32,7 +32,7 @@ python3 server.py
 
 Open http://localhost:8090. That is enough to play offline.
 
-`fetch_assets.py` downloads the models, textures and sounds (235 MB, 430 MB unpacked) from this repository's `assets-v1` release and checks their SHA-256.
+`fetch_assets.py` downloads the models, textures and sounds (235 MB, 430 MB unpacked) from this repository's `assets-v1` release and checks their SHA-256. While the repository is private, it needs the [GitHub CLI](https://cli.github.com) signed in to an account with access.
 
 For online play, start the multiplayer server in a second terminal:
 
